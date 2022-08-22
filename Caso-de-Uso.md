@@ -9,6 +9,6 @@
 * Verificar Histórico: Locatário acessa os carros que ele agendou;
 * Verificar Catálogo: Locatário tem acesso a carros disponíveis para alugar;
 * Manter Usuário: Manutenção dos dados do usuário;
-* Devolver Carro: RentCar registra que o carro foi devolvido;
+* Registrar Devolução: RentCar registra que o carro foi devolvido;
 * Manter Catálogo de Carros: Manutenção do catálogo de carros disponíveis;
 
