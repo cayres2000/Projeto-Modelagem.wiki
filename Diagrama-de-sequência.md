@@ -19,6 +19,10 @@
 ## Registrar Disponibilidade
 ![image](https://user-images.githubusercontent.com/56272453/190277229-999c13e0-4638-4fcd-98ed-5416bf81c779.png)
 
+## Consultar Historico
+![image](https://user-images.githubusercontent.com/56272453/190278129-effd872e-704c-4779-98cb-fd319dc0905d.png)
+
+
 
 
 
