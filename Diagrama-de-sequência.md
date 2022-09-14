@@ -16,7 +16,7 @@
 ## Listar Carros Disponibilizados
 ![image](https://user-images.githubusercontent.com/56272453/190280805-7c511adb-1af6-4187-a76e-4e1178aef542.png)
 
-## Registrar Disponibilidade
+## Retirar Disponibilidade
 ![image](https://user-images.githubusercontent.com/56272453/190277229-999c13e0-4638-4fcd-98ed-5416bf81c779.png)
 
 ## Verificar Historico
