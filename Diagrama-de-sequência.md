@@ -17,7 +17,7 @@
 ![image](https://user-images.githubusercontent.com/56272453/190280805-7c511adb-1af6-4187-a76e-4e1178aef542.png)
 
 ## Retirar Disponibilidade
-![image](https://user-images.githubusercontent.com/56272453/190277229-999c13e0-4638-4fcd-98ed-5416bf81c779.png)
+![image](https://user-images.githubusercontent.com/56272453/190280963-51a11c67-e910-4225-a3df-ca7f04280543.png)
 
 ## Verificar Historico
 ![image](https://user-images.githubusercontent.com/56272453/190280708-f9e36814-93af-4caa-ad9f-d6876014755a.png)
