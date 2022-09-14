@@ -22,6 +22,10 @@
 ## Verificar Historico
 ![image](https://user-images.githubusercontent.com/56272453/190278129-effd872e-704c-4779-98cb-fd319dc0905d.png)
 
+## Cancelar Locacao
+![image](https://user-images.githubusercontent.com/56272453/190280178-f17ec461-7da9-454e-a11d-fe8664d9fe2d.png)
+
+
 
 
 
