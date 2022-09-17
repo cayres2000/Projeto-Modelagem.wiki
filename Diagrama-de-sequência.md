@@ -25,6 +25,10 @@
 ## Cancelar Locacao
 ![image](https://user-images.githubusercontent.com/56272453/190280178-f17ec461-7da9-454e-a11d-fe8664d9fe2d.png)
 
+## Avaliar
+![image](https://user-images.githubusercontent.com/72108170/190867873-7df2b3a0-c01f-420d-9f3a-05c1f841d7b5.png)
+
+
 
 
 
