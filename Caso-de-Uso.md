@@ -22,7 +22,8 @@
 
 * Verificar Histórico:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191381953-67915eec-515a-4dcd-931e-bc6e6719b05f.png)
-* Cancelar Locação: Locatário cancela locação já realizada;
+* Cancelar Locação:<br>
+![image](https://user-images.githubusercontent.com/72108170/191382397-33529aa0-6c00-44df-b4d5-4b5f0c0a029d.png)
 * Verificar Catálogo: Locatário tem acesso a carros disponíveis para alugar;
 * Alugar Carro: Locatário realiza locação de veículo disponível;
 * Pagamento: Locatário realiza pagamento referente a locação;
