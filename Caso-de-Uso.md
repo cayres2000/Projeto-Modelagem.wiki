@@ -30,5 +30,6 @@
 ![image](https://user-images.githubusercontent.com/72108170/191383016-623e3b99-727c-4fb5-8e08-59f14631e695.png)
 * Pagamento: Locatário realiza pagamento referente a locação;
 * Manter Usuário: Manutenção dos dados do usuário;
-* Registrar Devolução: RentCar registra que o carro foi devolvido;
+* Registrar Devolução:<br>
+![image](https://user-images.githubusercontent.com/72108170/191383440-07b3c21c-1ac6-4781-a0c7-4c4d4baf0fd7.png)
 * Manter Catálogo de Carros: Manutenção do catálogo de carros disponíveis;
