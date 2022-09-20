@@ -24,12 +24,13 @@
 ![image](https://user-images.githubusercontent.com/72108170/191381953-67915eec-515a-4dcd-931e-bc6e6719b05f.png)
 * Cancelar Locação:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191382397-33529aa0-6c00-44df-b4d5-4b5f0c0a029d.png)
-* Verificar Catálogo: <br>;
+* Verificar Catálogo: <br>
 ![image](https://user-images.githubusercontent.com/56272453/191382717-b4d6c7d2-326e-47a9-9095-d2bf57d836c4.png)
 * Alugar Carro:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191383016-623e3b99-727c-4fb5-8e08-59f14631e695.png)
 * Pagamento: Locatário realiza pagamento referente a locação;
-* Manter Usuário: Manutenção dos dados do usuário;
+* Manter Usuário: <br>
+![image](https://user-images.githubusercontent.com/56272453/191383802-4f00f729-a41d-40d4-8720-9808c2efc447.png)
 * Registrar Devolução:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191383440-07b3c21c-1ac6-4781-a0c7-4c4d4baf0fd7.png)
 * Manter Catálogo de Carros: Manutenção do catálogo de carros disponíveis;
