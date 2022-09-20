@@ -24,7 +24,8 @@
 ![image](https://user-images.githubusercontent.com/72108170/191381953-67915eec-515a-4dcd-931e-bc6e6719b05f.png)
 * Cancelar Locação:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191382397-33529aa0-6c00-44df-b4d5-4b5f0c0a029d.png)
-* Verificar Catálogo: Locatário tem acesso a carros disponíveis para alugar;
+* Verificar Catálogo: <br>;
+![image](https://user-images.githubusercontent.com/56272453/191382717-b4d6c7d2-326e-47a9-9095-d2bf57d836c4.png)
 * Alugar Carro: Locatário realiza locação de veículo disponível;
 * Pagamento: Locatário realiza pagamento referente a locação;
 * Manter Usuário: Manutenção dos dados do usuário;
