@@ -28,7 +28,8 @@
 ![image](https://user-images.githubusercontent.com/56272453/191382717-b4d6c7d2-326e-47a9-9095-d2bf57d836c4.png)
 * Alugar Carro:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191383016-623e3b99-727c-4fb5-8e08-59f14631e695.png)
-* Pagamento: Locatário realiza pagamento referente a locação;
+* Pagamento:<br>
+![image](https://user-images.githubusercontent.com/70246116/191383988-22d6e8de-2f1f-408d-adf6-52be925e8846.png)
 * Manter Usuário: <br>
 ![image](https://user-images.githubusercontent.com/56272453/191383802-4f00f729-a41d-40d4-8720-9808c2efc447.png)
 * Registrar Devolução:<br>
