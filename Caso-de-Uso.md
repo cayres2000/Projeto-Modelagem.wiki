@@ -26,7 +26,8 @@
 ![image](https://user-images.githubusercontent.com/72108170/191382397-33529aa0-6c00-44df-b4d5-4b5f0c0a029d.png)
 * Verificar Catálogo: <br>;
 ![image](https://user-images.githubusercontent.com/56272453/191382717-b4d6c7d2-326e-47a9-9095-d2bf57d836c4.png)
-* Alugar Carro: Locatário realiza locação de veículo disponível;
+* Alugar Carro:<br>
+![image](https://user-images.githubusercontent.com/72108170/191383016-623e3b99-727c-4fb5-8e08-59f14631e695.png)
 * Pagamento: Locatário realiza pagamento referente a locação;
 * Manter Usuário: Manutenção dos dados do usuário;
 * Registrar Devolução: RentCar registra que o carro foi devolvido;
