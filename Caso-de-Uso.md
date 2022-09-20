@@ -15,7 +15,7 @@
 * Banco: Quem recebe e repassa os valores de locação;
 * Disponibilizar carro:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191380180-b78eb444-aa37-4787-8a2e-3c7a6ce50315.png)
-* Listar Carros Disponibilizados: Locador pode acessar sua lista de carros disponíveis para agendamento;<br>
+* Listar Carros Disponibilizados:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191380847-a57263b4-d1e0-4518-a0f3-2698fb86afaf.png)
 * Retirar Disponibilidade: Locador remove disponibilidade do carro;
 * Verificar Histórico: Locatário acessa os carros que ele agendou;
