@@ -18,7 +18,8 @@
 * Listar Carros Disponibilizados:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191381520-49777224-6d35-42c8-a7c7-4de269ceb3ee.png)
 * Retirar Disponibilidade: Locador remove disponibilidade do carro;
-* Verificar Histórico: Locatário acessa os carros que ele agendou;
+* Verificar Histórico:
+![image](https://user-images.githubusercontent.com/72108170/191381953-67915eec-515a-4dcd-931e-bc6e6719b05f.png)
 * Cancelar Locação: Locatário cancela locação já realizada;
 * Verificar Catálogo: Locatário tem acesso a carros disponíveis para alugar;
 * Alugar Carro: Locatário realiza locação de veículo disponível;
