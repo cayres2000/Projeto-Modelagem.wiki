@@ -33,4 +33,5 @@
 ![image](https://user-images.githubusercontent.com/56272453/191383802-4f00f729-a41d-40d4-8720-9808c2efc447.png)
 * Registrar Devolução:<br>
 ![image](https://user-images.githubusercontent.com/72108170/191383440-07b3c21c-1ac6-4781-a0c7-4c4d4baf0fd7.png)
-* Manter Catálogo de Carros: Manutenção do catálogo de carros disponíveis;
+* Manter Catálogo de Carros:<br>
+![image](https://user-images.githubusercontent.com/72108170/191383829-e6f405e0-c1ce-4c0b-ba60-c1201276fca7.png)
