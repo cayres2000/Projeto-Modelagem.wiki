@@ -7,7 +7,7 @@
 
 
 # Caso de uso
-![Caso de Uso](https://user-images.githubusercontent.com/56272453/186538010-8171da9e-a087-442f-93df-887014e5470b.jpg)
+![Caso de Uso](https://user-images.githubusercontent.com/56272453/191380466-c53ea20c-6c98-47eb-8970-30bd3cc5521c.jpg)
 # Descrição
 * Locador: Quem disponibiliza o carro;
 * Locatário: Quem tem interesse em alugar um carro;
