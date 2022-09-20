@@ -13,7 +13,7 @@
 * Locatário: Quem tem interesse em alugar um carro;
 * RentCar: Funcionário da empresa;
 * Banco: Quem recebe e repassa os valores de locação;
-* Disponibilizar carro:
+* Disponibilizar carro:\n
 ![image](https://user-images.githubusercontent.com/72108170/191380180-b78eb444-aa37-4787-8a2e-3c7a6ce50315.png)
 * Listar Carros Disponibilizados: Locador pode acessar sua lista de carros disponíveis para agendamento;
 * Retirar Disponibilidade: Locador remove disponibilidade do carro;
