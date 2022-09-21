@@ -25,7 +25,7 @@
 ## Cancelar Locacao***
 ![image](https://user-images.githubusercontent.com/72108170/191627844-f7b777bf-8cdb-4413-a381-37194a7a2bce.png)
 
-## Avaliar
+## Avaliar***
 ![image](https://user-images.githubusercontent.com/72108170/191628888-7ee052d2-835c-49f1-97bc-b5457d36882f.png)
 
 ## Registrar Devolução
