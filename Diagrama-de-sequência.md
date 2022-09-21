@@ -26,7 +26,7 @@
 ![image](https://user-images.githubusercontent.com/72108170/191627844-f7b777bf-8cdb-4413-a381-37194a7a2bce.png)
 
 ## Avaliar
-![image](https://user-images.githubusercontent.com/72108170/190867873-7df2b3a0-c01f-420d-9f3a-05c1f841d7b5.png)
+![image](https://user-images.githubusercontent.com/72108170/191628888-7ee052d2-835c-49f1-97bc-b5457d36882f.png)
 
 ## Registrar Devolução
 ![image](https://user-images.githubusercontent.com/72108170/190868149-e85a3f6f-5129-4e62-b8c5-6586de497e42.png)
