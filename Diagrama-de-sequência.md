@@ -19,7 +19,7 @@
 ## Retirar Disponibilidade
 ![image](https://user-images.githubusercontent.com/56272453/190281264-efe5bc08-0c61-4b09-a979-7927e0c9359a.png)
 
-## Verificar Historico
+## Verificar Historico***
 ![image](https://user-images.githubusercontent.com/56272453/190280708-f9e36814-93af-4caa-ad9f-d6876014755a.png)
 
 ## Cancelar Locacao
