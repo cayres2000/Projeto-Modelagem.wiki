@@ -20,7 +20,7 @@
 ![image](https://user-images.githubusercontent.com/56272453/190281264-efe5bc08-0c61-4b09-a979-7927e0c9359a.png)
 
 ## Verificar Historico***
-![image](https://user-images.githubusercontent.com/56272453/191625941-a0fb9fbb-7e1d-4b9c-b21a-8829e1011085.png)
+![image](https://user-images.githubusercontent.com/56272453/191627235-a9677860-c94c-4a80-bbfe-4c8f6f287a98.png)
 
 ## Cancelar Locacao
 ![image](https://user-images.githubusercontent.com/56272453/190280178-f17ec461-7da9-454e-a11d-fe8664d9fe2d.png)
