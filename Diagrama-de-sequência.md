@@ -35,7 +35,7 @@
 ![image](https://user-images.githubusercontent.com/48872197/191074711-6673546f-6295-45a7-a4e2-1f1c7957ec41.png)
 
 ## Pagamento***
-![image](https://user-images.githubusercontent.com/48872197/192651298-f1805584-a5c1-491e-80b6-622a5c917546.png)
+![image](https://user-images.githubusercontent.com/48872197/192652332-8dfad838-6ac4-4382-b2c5-6ac0530fa50f.png)
 
 ## Manter Usuário***
 ![image](https://user-images.githubusercontent.com/70246116/192354700-2e9fd761-3e32-4fe4-b050-5d2e1dac94f9.png)
