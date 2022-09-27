@@ -16,8 +16,8 @@
 ## Listar Carros Disponibilizados***
 ![image](https://user-images.githubusercontent.com/56272453/191627891-fbe1b6a0-9ad8-4e56-afac-3f73a3289c63.png)
 
-## Retirar Disponibilidade
-![image](https://user-images.githubusercontent.com/56272453/190281264-efe5bc08-0c61-4b09-a979-7927e0c9359a.png)
+## Retirar Disponibilidade***
+![image](https://user-images.githubusercontent.com/72108170/192650531-34b6ca0c-1416-4deb-be55-103411413ce4.png)
 
 ## Verificar Historico***
 ![image](https://user-images.githubusercontent.com/56272453/191627235-a9677860-c94c-4a80-bbfe-4c8f6f287a98.png)
