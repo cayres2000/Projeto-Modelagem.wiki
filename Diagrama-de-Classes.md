@@ -7,4 +7,4 @@
 
 # Diagrama de Classes
 
-![Diagrama de Classe](https://user-images.githubusercontent.com/56272453/187798460-eaec90a7-d2ff-430f-bf98-91dd2284e964.jpg)
+![Diagrama sem nome](https://user-images.githubusercontent.com/56272453/192650272-b0565f42-6f7d-4a56-bd08-5fd8d3b0f854.jpg)
