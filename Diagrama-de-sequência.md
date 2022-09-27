@@ -34,8 +34,8 @@
 ## Alugar Carro
 ![image](https://user-images.githubusercontent.com/48872197/191074711-6673546f-6295-45a7-a4e2-1f1c7957ec41.png)
 
-## Pagamento
-![image](https://user-images.githubusercontent.com/48872197/191075253-0ca7249d-3959-4dd8-b0f8-53d83518557b.png)
+## Pagamento***
+![image](https://user-images.githubusercontent.com/48872197/192651298-f1805584-a5c1-491e-80b6-622a5c917546.png)
 
 ## Manter Usuário***
 ![image](https://user-images.githubusercontent.com/70246116/192354700-2e9fd761-3e32-4fe4-b050-5d2e1dac94f9.png)
