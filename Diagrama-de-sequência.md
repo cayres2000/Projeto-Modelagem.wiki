@@ -28,8 +28,8 @@
 ## Avaliar***
 ![image](https://user-images.githubusercontent.com/72108170/191628888-7ee052d2-835c-49f1-97bc-b5457d36882f.png)
 
-## Registrar Devolução
-![image](https://user-images.githubusercontent.com/72108170/190868149-e85a3f6f-5129-4e62-b8c5-6586de497e42.png)
+## Registrar Devolução***
+![image](https://user-images.githubusercontent.com/56272453/192650045-90bff288-ee56-411d-8763-262392650801.png)
 
 ## Alugar Carro
 ![image](https://user-images.githubusercontent.com/48872197/191074711-6673546f-6295-45a7-a4e2-1f1c7957ec41.png)
