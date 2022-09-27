@@ -31,8 +31,8 @@
 ## Registrar Devolução***
 ![image](https://user-images.githubusercontent.com/56272453/192650045-90bff288-ee56-411d-8763-262392650801.png)
 
-## Alugar Carro
-![image](https://user-images.githubusercontent.com/48872197/191074711-6673546f-6295-45a7-a4e2-1f1c7957ec41.png)
+## Alugar Carro***
+![image](https://user-images.githubusercontent.com/48872197/192654058-c744d72d-7144-46be-bb03-f24e8b0b0bdf.png)
 
 ## Pagamento***
 ![image](https://user-images.githubusercontent.com/48872197/192652332-8dfad838-6ac4-4382-b2c5-6ac0530fa50f.png)
