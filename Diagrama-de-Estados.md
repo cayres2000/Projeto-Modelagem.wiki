@@ -13,4 +13,8 @@
 ## Locador
 ![Diagrama sem nome](https://user-images.githubusercontent.com/72108170/193466061-183e7271-11cd-4bf3-b90b-62a2cc44328e.png)
 
+## Locacao
+![Diagrama sem nome (1)](https://user-images.githubusercontent.com/72108170/193466628-29d6fd0c-94fd-45c0-beab-16f815cfb72f.png)
+
+
 
