@@ -8,4 +8,5 @@
 # Diagrama de Estados
 
 ## Locatario
-![DiagramaEstado Locatario](https://user-images.githubusercontent.com/72108170/193465923-67a0ebd2-7625-47c2-80a2-9f3f51e4c1d2.png)
+![DiagramaEstado Locatario (1)](https://user-images.githubusercontent.com/72108170/193465964-ebad631b-212a-4d36-b397-8e54098a881a.png)
+
