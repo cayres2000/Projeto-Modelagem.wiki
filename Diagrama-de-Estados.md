@@ -10,3 +10,7 @@
 ## Locatario
 ![DiagramaEstado Locatario (1)](https://user-images.githubusercontent.com/72108170/193465964-ebad631b-212a-4d36-b397-8e54098a881a.png)
 
+## Locador
+![Diagrama sem nome](https://user-images.githubusercontent.com/72108170/193466061-183e7271-11cd-4bf3-b90b-62a2cc44328e.png)
+
+
