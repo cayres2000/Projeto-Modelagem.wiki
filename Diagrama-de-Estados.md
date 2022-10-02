@@ -16,6 +16,9 @@
 ## Locacao
 ![Diagrama sem nome (1)](https://user-images.githubusercontent.com/72108170/193466628-29d6fd0c-94fd-45c0-beab-16f815cfb72f.png)
 
+## Carro
+![DiagramaEstado NotaFiscal](https://user-images.githubusercontent.com/72108170/193467045-e901006f-f6e1-4955-8857-2e00e2895457.png)
+
 ## Nota Fiscal
 ![DiagramaEstado NotaFiscal](https://user-images.githubusercontent.com/72108170/193466945-bb0504ac-cae8-4cb2-bf4e-060258e269e7.png)
 
