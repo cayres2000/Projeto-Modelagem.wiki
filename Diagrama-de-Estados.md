@@ -22,6 +22,8 @@
 ## Nota Fiscal
 ![DiagramaEstado NotaFiscal](https://user-images.githubusercontent.com/72108170/193466945-bb0504ac-cae8-4cb2-bf4e-060258e269e7.png)
 
+## Recibo
+![image](https://user-images.githubusercontent.com/70246116/193942295-e377232a-3d61-4e29-b289-b21b2f8ab75d.png)
 
 
 
