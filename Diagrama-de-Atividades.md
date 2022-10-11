@@ -7,4 +7,5 @@
 
 # Diagrama de Atividades
 
-## Geral
+## Operação Completa
+![Diagrama de Atividade - Operação Completa](https://user-images.githubusercontent.com/72108170/195209005-44399198-fefc-42ba-b317-f733dd45bc59.jpg)
