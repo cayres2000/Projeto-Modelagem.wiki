@@ -17,6 +17,7 @@
 ![Diagrama de Atividade - ManuntencaoCarro](https://user-images.githubusercontent.com/72108170/195212921-5277f666-3eda-4ee7-962f-cdec80f2b114.jpg)
 
 # Diagrama de Componentes
-![Diagrama sem nome](https://user-images.githubusercontent.com/72108170/196053018-09789b64-586b-485b-a3fc-94d6f42959b6.jpg)
+![DiagramaComponentes](https://user-images.githubusercontent.com/56272453/196556012-ae83634c-8969-4765-84d2-77f6d0047d84.jpg)
+
 
 
