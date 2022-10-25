@@ -16,12 +16,11 @@
 ## Manter catálogo
 ![Diagrama de Atividade - ManuntencaoCarro](https://user-images.githubusercontent.com/72108170/195212921-5277f666-3eda-4ee7-962f-cdec80f2b114.jpg)
 
-## Diagrama de Implantação
-![Diagrama sem nome](https://user-images.githubusercontent.com/56272453/197831788-ca21b823-d145-461e-9414-9bfea2f9801e.jpg)
-
-
 # Diagrama de Componentes
 ![DiagramaComponentes](https://user-images.githubusercontent.com/56272453/196556012-ae83634c-8969-4765-84d2-77f6d0047d84.jpg)
+
+## Diagrama de Implantação
+![Diagrama sem nome](https://user-images.githubusercontent.com/56272453/197831788-ca21b823-d145-461e-9414-9bfea2f9801e.jpg)
 
 
 
