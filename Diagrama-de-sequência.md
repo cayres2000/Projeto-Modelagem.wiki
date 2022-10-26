@@ -5,7 +5,7 @@
 * Vinicius Cayres Gago R.A.: 22.120.037-1
 * Bruno Silva Pereira R.A.: 22.217.018-5
 
-# Diagrama de Classes
+# Diagrama de Sequência
 
 ## Verificar Catálogo
 ![image](https://user-images.githubusercontent.com/72108170/191625573-7c9812e6-8182-4adc-aa15-84e7cfda842f.png)
